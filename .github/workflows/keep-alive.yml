@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Render service
-        run: curl -s climbing-tracker-rjnj.onrender.com > /dev/null || echo "Ping failed"
+        run: curl -s climbing.hariviggy.com > /dev/null || echo "Ping failed"
